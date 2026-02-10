@@ -24,8 +24,6 @@ TARGET_LANG = "es"  # Output language
 
 PyAudio==0.2.14
 
-https://www.geeksforgeeks.org/nlp/speech-to-speech-translation/
-
 Install Python 3.11
 
 pyenv install 3.11.9
